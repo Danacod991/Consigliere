@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#183d38">
+  <meta name="description" content="A thoughtful partner for the decisions in front of you.">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon-192.png">
+  <link rel="stylesheet" href="/style.css">
+  <title>Consigliere</title>
+</head>
+<body>
+  <div class="app">
+    <header><div class="brand"><span class="mark">C</span><div><strong>Consigliere</strong><span class="subtitle">Your thought partner</span></div></div><button id="new" class="new" title="Start a new conversation" aria-label="Start a new conversation">+ <span>New conversation</span></button></header>
+    <main id="conversation" aria-live="polite">
+      <section id="welcome" class="welcome"><div class="eyebrow"><span></span> A PLACE TO THINK CLEARLY</div><h1>What are you<br>working through?</h1><p>Bring the messy question, the decision, or the draft. We'll work through it together.</p><div class="suggestions"><button data-prompt="Help me think through a decision I'm facing.">Think through a decision <span>↗</span></button><button data-prompt="Pressure-test an idea I'm considering.">Pressure-test an idea <span>↗</span></button><button data-prompt="Help me prepare for a difficult conversation.">Prepare for a conversation <span>↗</span></button></div></section>
+      <div id="messages" class="messages"></div>
+    </main>
+    <footer><form id="form"><label class="sr-only" for="input">Your message</label><textarea id="input" rows="1" placeholder="What's on your mind?" maxlength="20000" required></textarea><button class="send" type="submit" aria-label="Send message" title="Send message">↑</button></form><div class="footnote">A thoughtful second perspective. Your conversation stays in this browser.</div><div id="status" role="status"></div></footer>
+  </div>
+  <script src="/app.js" defer></script>
+</body></html>
